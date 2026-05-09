@@ -1,5 +1,10 @@
 🏠 House Price Intelligence API
 
+## 🌐 Live Demo
+> **Try it now on your phone/Pc !**  
+> 👉 Click here for Interactive API Docs => https://house-price-intelligence-api.onrender.com
+
+---
 A production-ready Inference Engine that predicts house prices by evaluating inputs against four different machine learning models simultaneously. This project demonstrates how to bridge the gap between Data Science (Model Training) and Software Engineering (API Deployment).
 🎯 The Problem
 
